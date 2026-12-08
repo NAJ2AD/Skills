@@ -8,7 +8,7 @@ A collection of reusable instructions and resources for AI agents.
 - [docs/creating-skills.md](docs/creating-skills.md): how to design, add, and check a skill.
 - [templates/skill-template.md](templates/skill-template.md): a starting point for a new skill's `SKILL.md`.
 
-The collection is currently empty. Add each skill under `skills/<skill-name>/` using a short lowercase, hyphenated name. Keep its instructions and any resources together:
+Add each skill under `skills/<skill-name>/` using a short lowercase, hyphenated name. Keep its instructions and any resources together:
 
 ```text
 skills/
@@ -31,4 +31,4 @@ This repository is public. Review contributions for private information, credent
 
 ## Skill index
 
-No skills have been added yet.
+- [Plant Simulation Guide](skills/plant-simulation-guide/SKILL.md): Plan, build, troubleshoot, and analyze Tecnomatix Plant Simulation projects.
